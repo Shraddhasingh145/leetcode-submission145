@@ -11,3 +11,27 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 🛠️ Tools
 - Language: C++
 - Auto-sync: LeetHub v2
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Math
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Number Theory
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
+<!---LeetCode Topics End-->
