@@ -42,9 +42,14 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
 ## Sorting
 |  |
 | ------- |
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
