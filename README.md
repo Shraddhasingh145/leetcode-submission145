@@ -17,6 +17,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Array
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Math
 |  |
@@ -34,4 +35,8 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
