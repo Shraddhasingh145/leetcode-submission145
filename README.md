@@ -21,6 +21,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0977-squares-of-a-sorted-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Math
 |  |
@@ -54,8 +55,13 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0977-squares-of-a-sorted-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
