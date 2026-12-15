@@ -17,6 +17,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0922-sort-array-by-parity-ii) |
@@ -26,6 +27,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
@@ -44,6 +46,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
