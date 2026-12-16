@@ -29,6 +29,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
+| [0367-valid-perfect-square](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0367-valid-perfect-square) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
@@ -71,5 +72,6 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Binary Search
 |  |
 | ------- |
+| [0367-valid-perfect-square](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
