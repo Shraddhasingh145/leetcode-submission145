@@ -17,6 +17,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Array
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0704-binary-search) |
@@ -49,6 +50,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Two Pointers
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
