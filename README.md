@@ -25,6 +25,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | [0922-sort-array-by-parity-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1480-running-sum-of-1d-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1480-running-sum-of-1d-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Math
 |  |
@@ -86,4 +87,8 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0069-sqrtx) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
