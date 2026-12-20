@@ -17,6 +17,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0033-search-in-rotated-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
@@ -80,6 +81,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0441-arranging-coins) |
