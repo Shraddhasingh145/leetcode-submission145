@@ -71,11 +71,13 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | [0977-squares-of-a-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
 | [0917-reverse-only-letters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0917-reverse-only-letters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -104,8 +106,14 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting Sort
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
