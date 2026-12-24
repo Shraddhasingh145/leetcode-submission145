@@ -36,6 +36,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | ------- |
 | [0069-sqrtx](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0441-arranging-coins) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -122,4 +123,8 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
