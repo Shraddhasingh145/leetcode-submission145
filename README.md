@@ -17,6 +17,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0033-search-in-rotated-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
@@ -108,6 +109,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0001-two-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting Sort
