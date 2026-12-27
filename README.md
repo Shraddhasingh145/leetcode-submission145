@@ -60,6 +60,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0125-valid-palindrome](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
@@ -81,6 +82,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0345-reverse-vowels-of-a-string) |
 | [0917-reverse-only-letters](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0917-reverse-only-letters) |
