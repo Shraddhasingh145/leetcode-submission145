@@ -24,6 +24,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0922-sort-array-by-parity-ii) |
