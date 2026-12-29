@@ -33,6 +33,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1920-build-array-from-permutation) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -114,6 +115,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/1732-find-the-highest-altitude) |
 ## Simulation
 |  |
 | ------- |
