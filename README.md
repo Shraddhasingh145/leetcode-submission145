@@ -18,6 +18,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -64,6 +65,7 @@ Welcome to my coding workout log. Every folder here is a puzzle I fought with, a
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Shraddhasingh145/leetcode-submission145/tree/master/0189-rotate-array) |
